@@ -1,0 +1,5 @@
+{
+  "dataset_name": "Academic paper abstract style corpus",
+  "dataset_reference": "Local academic-paper sample inspired by scientific abstracts, methods, and discussion sections.",
+  "dataset_note": "This repository uses a compact local research corpus so retrieval, grounding, and citation workflows remain deterministic and easy to validate without external APIs."
+}
