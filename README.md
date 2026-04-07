@@ -116,6 +116,20 @@ Exemplo:
 }
 ```
 
+### Contrato da API
+`POST /search` retorna:
+- `query`
+- `answer`
+- `confidence`
+- `sources`
+- `limitation_note`
+
+Esse contrato é útil para:
+- scholarly search assistants;
+- evidence panels;
+- editorial copilots;
+- logging e observabilidade de retrieval.
+
 ### Do básico ao avançado
 No nível básico, este é um pipeline de busca lexical + resposta estruturada.
 
@@ -133,6 +147,14 @@ No nível avançado, ele permite discutir:
 - mostra RAG com foco em busca e não só chatbot;
 - enfatiza grounding e citação, pontos muito relevantes em contexto editorial e acadêmico;
 - é fácil de evoluir para um stack mais próximo de produção.
+
+### Arquitetura alvo em produção
+Uma evolução natural deste MVP seria:
+- ingestão de abstracts e seções completas;
+- hybrid search com lexical + vetorial;
+- reranking;
+- sinais adicionais de citation graph e freshness;
+- API consumida por produto de descoberta científica.
 
 ## EN
 
@@ -191,3 +213,12 @@ This repository is useful to discuss:
 - grounded scientific answers;
 - citation transparency;
 - evolution toward hybrid search and richer production RAG systems.
+
+### Production-facing interpretation
+This MVP already separates:
+- corpus preparation;
+- retrieval;
+- answer building;
+- API delivery.
+
+That is a useful handoff shape for engineering teams building scientific information products.
