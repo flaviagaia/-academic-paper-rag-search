@@ -32,17 +32,17 @@ flowchart LR
 ```
 
 ### Estrutura do repositório
-- [src/sample_data.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/src/sample_data.py)
+- [src/sample_data.py](src/sample_data.py)
   Gera o corpus local de papers.
-- [src/retrieval.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/src/retrieval.py)
+- [src/retrieval.py](src/retrieval.py)
   Implementa o retrieval com `TF-IDF + cosine similarity`.
-- [src/generation.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/src/generation.py)
+- [src/generation.py](src/generation.py)
   Constrói a resposta grounded e as citações.
-- [src/pipeline.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/src/pipeline.py)
+- [src/pipeline.py](src/pipeline.py)
   Orquestra o run ponta a ponta.
-- [app.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/app.py)
+- [app.py](app.py)
   Expõe a API de busca/Q&A.
-- [tests/test_project.py](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/tests/test_project.py)
+- [tests/test_project.py](tests/test_project.py)
   Valida o contrato do pipeline.
 
 ### Corpus científico local
@@ -77,7 +77,7 @@ O projeto inclui `FastAPI` para mostrar como a funcionalidade pode ser plugada e
 
 ### Contrato de saída
 O pipeline gera:
-- [academic_rag_search_report.json](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/data/processed/academic_rag_search_report.json)
+- [academic_rag_search_report.json](data/processed/academic_rag_search_report.json)
 
 Campos principais:
 - `query`
@@ -142,11 +142,6 @@ No nível avançado, ele permite discutir:
 - API handoff para engenharia;
 - evolução para embeddings, hybrid ranking e citation graph signals.
 
-### Como defender este projeto em entrevista
-- ele tem aderência direta a conteúdo científico;
-- mostra RAG com foco em busca e não só chatbot;
-- enfatiza grounding e citação, pontos muito relevantes em contexto editorial e acadêmico;
-- é fácil de evoluir para um stack mais próximo de produção.
 
 ### Arquitetura alvo em produção
 Uma evolução natural deste MVP seria:
@@ -180,7 +175,7 @@ This repository is designed for that setting: **scholarly search with grounding*
 
 ### Output contract
 The project exports:
-- [academic_rag_search_report.json](/Users/flaviagaia/Documents/CV_FLAVIA_CODEX/-academic-paper-rag-search/data/processed/academic_rag_search_report.json)
+- [academic_rag_search_report.json](data/processed/academic_rag_search_report.json)
 
 Main fields:
 - `query`
